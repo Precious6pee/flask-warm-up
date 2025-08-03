@@ -1,0 +1,26 @@
+{% extends "/layout/base.html" %}
+
+{% block title %}Home{% endblock %}
+
+{% block body %}
+	<h1 style="text-align: center;"> hello there </h1> 
+	<br/>
+	<br/>
+	{% for message in get_flashed_messages()  %}
+		<p style="text-align: center;">{{ message }}</p>
+	{% endfor %}
+	<form method='post' style="text-align: center;">
+		{{ form.hidden_tag() }}
+		{{ form.name.label }} <br><br>{{ form.name(id='my-text-field') }}<br>
+		{{ form.submit() }}
+	</form>
+	{% if name %}
+		<h1 style="text-align: center;">your name is {{ name }}</h1>
+	{% endif %}
+
+	<a href="{{ url_for('usersFromDB') }}" style="text-align: center; display: block;">
+		<button>CHECK USERS</button>
+	</a>
+
+	
+{% endblock %}

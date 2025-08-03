@@ -1,0 +1,20 @@
+{% extends "/layout/base.html" %}
+
+{% block title %} Update {{ name }}{% endblock %}
+
+{% block body %}
+	<h1 style="text-align: center;"> hello there </h1> 
+	<br>
+	<h3>UPDATE name of a USER and corresponding ROLE ( Admin / Moderator / User )</h3>
+	<br><br>
+	{% for message in get_flashed_messages()  %}
+		<p style="text-align: center;">{{ message }}</p>
+	{% endfor %}
+	<form method="post">
+		{{ form.hidden_tag() }}
+		{{ form.name.label }}<br><br> {{ form.name(id='userName', value=name) }}<br><br>
+		{{ form.role.label }}<br><br> {{ form.role(id='userRole', value=role) }}<br><br>
+		{{ form.submit() }}
+	</form>
+	<br>
+{% endblock %}

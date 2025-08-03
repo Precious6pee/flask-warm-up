@@ -1,0 +1,19 @@
+body {
+	display : flex;
+	align-items : center;
+	justify-content : center;
+	padding : 25px;
+}
+
+table, th, td {
+	border-collapse: collapse;
+	border: 1px solid black;
+}
+
+td {
+	text-align: center;
+}
+
+a{
+	text-decoration: none;
+}

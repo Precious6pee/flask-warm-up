@@ -1,0 +1,54 @@
+Flask
+Flask-Bootstrap
+Flask-Mail
+Flask-Migrate
+Flask-Moment
+Flask-SQLAlchemy
+Flask-Script
+Flask-WTF
+Flask-Login
+Flask-Cors
+
+flask-jwt-extended
+Flask-Limiter
+Flask-Caching
+requests
+
+
+#Background 
+tasks
+celery
+redis
+
+
+# Utilities
+
+python-dotenv
+
+Pillow
+python-multipart
+validators
+bleach
+
+
+# Security
+
+cryptography
+bcrypt
+
+
+# Monitoring and logging
+
+structlog
+sentry-sdk
+
+
+#server
+gunicorn
+
+# Development
+
+pytest
+pytest-flask
+black
+flake8
